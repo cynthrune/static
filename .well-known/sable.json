@@ -2,5 +2,13 @@
   "$schema": "https://app.sable.moe/well-known-sable.schema.json",
   "branding": {
     "appName": "Sable on cynixia.com"
+  },
+  "settingsDefaults": {
+    "sendAttachmentsAsGallery": true,
+    "captionPosition": "above",
+    "timelineEmoteSize": "24",
+    "usernameClick": "profile",
+    "showRoomIcon": "always",
+    "messagePreviews": "direct"
   }
 }
